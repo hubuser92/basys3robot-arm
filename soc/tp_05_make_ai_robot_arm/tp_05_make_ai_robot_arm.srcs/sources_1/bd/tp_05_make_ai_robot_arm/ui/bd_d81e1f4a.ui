@@ -1,0 +1,76 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.848282",
+   "Default View_TopLeft":"426,373",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port usb_uart -pg 1 -lvl 7 -x 2130 -y 450 -defaultsOSRD
+preplace port bt_uart -pg 1 -lvl 7 -x 2130 -y 290 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x 0 -y 700 -defaultsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x 0 -y 730 -defaultsOSRD
+preplace port port-id_servo1_0 -pg 1 -lvl 7 -x 2130 -y 720 -defaultsOSRD
+preplace port port-id_servo2_0 -pg 1 -lvl 7 -x 2130 -y 750 -defaultsOSRD
+preplace port port-id_servo3_0 -pg 1 -lvl 7 -x 2130 -y 780 -defaultsOSRD
+preplace port port-id_servo4_0 -pg 1 -lvl 7 -x 2130 -y 810 -defaultsOSRD
+preplace port port-id_servo5_0 -pg 1 -lvl 7 -x 2130 -y 840 -defaultsOSRD
+preplace port port-id_servo6_0 -pg 1 -lvl 7 -x 2130 -y 870 -defaultsOSRD
+preplace port port-id_echo_0 -pg 1 -lvl 0 -x 0 -y 1130 -defaultsOSRD
+preplace port port-id_trig_0 -pg 1 -lvl 7 -x 2130 -y 970 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 2 -x 410 -y 810 -defaultsOSRD
+preplace inst clk_wiz -pg 1 -lvl 1 -x 110 -y 720 -defaultsOSRD
+preplace inst microblaze_riscv_0 -pg 1 -lvl 4 -x 1170 -y 890 -defaultsOSRD
+preplace inst microblaze_riscv_0_local_memory -pg 1 -lvl 5 -x 1620 -y 900 -defaultsOSRD
+preplace inst microblaze_riscv_0_axi_periph -pg 1 -lvl 5 -x 1620 -y 480 -defaultsOSRD
+preplace inst microblaze_riscv_0_axi_intc -pg 1 -lvl 3 -x 760 -y 860 -defaultsOSRD
+preplace inst microblaze_riscv_0_xlconcat -pg 1 -lvl 2 -x 410 -y 300 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 3 -x 760 -y 1060 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 6 -x 1970 -y 460 -defaultsOSRD
+preplace inst axi_uartlite_1 -pg 1 -lvl 6 -x 1970 -y 300 -defaultsOSRD
+preplace inst my_pwm_6ch_0 -pg 1 -lvl 6 -x 1970 -y 790 -defaultsOSRD
+preplace inst my_ultrasonic_0 -pg 1 -lvl 6 -x 1970 -y 970 -defaultsOSRD
+preplace inst axi_timer_0 -pg 1 -lvl 6 -x 1970 -y 110 -defaultsOSRD
+preplace inst my_ai_accel_0 -pg 1 -lvl 6 -x 1970 -y 620 -defaultsOSRD
+preplace netloc axi_timer_0_interrupt 1 1 6 230 220 NJ 220 NJ 220 NJ 220 NJ 220 2110
+preplace netloc axi_uartlite_0_interrupt 1 1 6 210 200 NJ 200 NJ 200 NJ 200 1840J 540 2110
+preplace netloc axi_uartlite_1_interrupt 1 1 6 220 210 NJ 210 NJ 210 NJ 210 1830J 380 2110
+preplace netloc echo_0_1 1 0 6 NJ 1130 NJ 1130 640J 980 NJ 980 NJ 980 1770J
+preplace netloc mdm_1_debug_sys_rst 1 1 3 230 700 NJ 700 880
+preplace netloc microblaze_riscv_0_Clk 1 1 5 220 710 600 990 910 990 1460 230 1810
+preplace netloc microblaze_riscv_0_intr 1 2 1 630 300n
+preplace netloc my_pwm_6ch_0_servo1 1 6 1 2110J 720n
+preplace netloc my_pwm_6ch_0_servo2 1 6 1 2110J 750n
+preplace netloc my_pwm_6ch_0_servo3 1 6 1 NJ 780
+preplace netloc my_pwm_6ch_0_servo4 1 6 1 2110J 800n
+preplace netloc my_pwm_6ch_0_servo5 1 6 1 2110J 820n
+preplace netloc my_pwm_6ch_0_servo6 1 6 1 2100J 840n
+preplace netloc my_ultrasonic_0_trig 1 6 1 NJ 970
+preplace netloc proc_sys_reset_0_bus_struct_reset 1 2 3 610J 750 NJ 750 1470
+preplace netloc proc_sys_reset_0_mb_reset 1 2 2 590 970 900J
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 2 4 620 660 NJ 660 1470 240 1820
+preplace netloc reset_1 1 0 2 20 650 200
+preplace netloc sys_clock_1 1 0 1 NJ 730
+preplace netloc axi_uartlite_0_UART 1 6 1 NJ 450
+preplace netloc axi_uartlite_1_UART 1 6 1 NJ 290
+preplace netloc microblaze_riscv_0_axi_dp 1 4 1 1430 300n
+preplace netloc microblaze_riscv_0_axi_periph_M01_AXI 1 5 1 N 440
+preplace netloc microblaze_riscv_0_axi_periph_M02_AXI 1 5 1 1800 280n
+preplace netloc microblaze_riscv_0_axi_periph_M03_AXI 1 5 1 1800 480n
+preplace netloc microblaze_riscv_0_axi_periph_M04_AXI 1 5 1 1780 500n
+preplace netloc microblaze_riscv_0_axi_periph_M05_AXI 1 5 1 1790 60n
+preplace netloc microblaze_riscv_0_debug 1 3 1 890 880n
+preplace netloc microblaze_riscv_0_dlmb_1 1 4 1 N 870
+preplace netloc microblaze_riscv_0_ilmb_1 1 4 1 N 890
+preplace netloc microblaze_riscv_0_intc_axi 1 2 4 640 720 NJ 720 NJ 720 1770
+preplace netloc microblaze_riscv_0_interrupt 1 3 1 N 860
+preplace netloc microblaze_riscv_0_axi_periph_M06_AXI 1 5 1 1790 540n
+levelinfo -pg 1 0 110 410 760 1170 1620 1970 2130
+pagesize -pg 1 -db -bbox -sgen -110 0 2240 1150
+"
+}
+{
+   "da_axi4_cnt":"7",
+   "da_board_cnt":"3",
+   "da_clkrst_cnt":"1",
+   "da_microblaze_riscv_cnt":"1"
+}

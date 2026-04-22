@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER my_ai_accelerator
+	OPTION supported_peripherals = (my_ai_accelerator);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = my_ai_accelerator;
+END DRIVER

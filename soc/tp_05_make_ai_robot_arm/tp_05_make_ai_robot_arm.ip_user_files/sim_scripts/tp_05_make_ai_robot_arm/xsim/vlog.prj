@@ -1,0 +1,21 @@
+verilog xil_defaultlib --include "../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/3cbc" --include "../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/ec67/hdl" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_clk_wiz_0/tp_05_make_ai_robot_arm_clk_wiz_0_clk_wiz.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_clk_wiz_0/tp_05_make_ai_robot_arm_clk_wiz_0.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_lmb_bram_0/sim/tp_05_make_ai_robot_arm_lmb_bram_0.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_microblaze_riscv_0_axi_periph_imp_xbar_0/sim/tp_05_make_ai_robot_arm_microblaze_riscv_0_axi_periph_imp_xbar_0.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_microblaze_riscv_0_xlconcat_0/sim/tp_05_make_ai_robot_arm_microblaze_riscv_0_xlconcat_0.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/4219/hdl/my_pwm_6ch_slave_lite_v1_0_S00_AXI.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/4219/hdl/my_pwm_6ch.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_my_pwm_6ch_0_0/sim/tp_05_make_ai_robot_arm_my_pwm_6ch_0_0.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/fd87/hdl/my_ultrasonic_slave_lite_v1_0_S00_AXI.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/fd87/hdl/my_ultrasonic.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_my_ultrasonic_0_0/sim/tp_05_make_ai_robot_arm_my_ultrasonic_0_0.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/c73a/hdl/my_ai_accel_slave_lite_v1_0_S00_AXI.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ipshared/c73a/hdl/my_ai_accel.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_my_ai_accel_0_0/sim/tp_05_make_ai_robot_arm_my_ai_accel_0_0.v" \
+"../../../../tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/sim/tp_05_make_ai_robot_arm.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

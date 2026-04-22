@@ -1,0 +1,16 @@
+// Mem file initialization records.
+//
+// SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+// Vivado v2024.2 (64-bit)
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+// Created on Tuesday April 21, 2026 - 08:37:00 pm, from:
+//
+//     Map file     - /home/betaboy/workspace_ondevice_2/SoC/tp_05_make_ai_robot_arm/tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/tp_05_make_ai_robot_arm.bmm
+//     Data file(s) - /home/betaboy/workspace_ondevice_2/SoC/tp_05_make_ai_robot_arm/tp_05_make_ai_robot_arm.gen/sources_1/bd/tp_05_make_ai_robot_arm/ip/tp_05_make_ai_robot_arm_microblaze_riscv_0_1/data/riscv_bootloop.elf
+//
+// Address space 'tp_05_make_ai_robot_arm_i_microblaze_riscv_0.tp_05_make_ai_robot_arm_i_microblaze_riscv_0_local_memory_lmb_bram_128K_17_ADDR_SPACE', bit lane [31:0].
+//
+// Bus width = 32 bits, number of bus blocks = 1.
+
+@0000000000000000
+    0000006F
